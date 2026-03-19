@@ -1,0 +1,13 @@
+Q1: Identify the age group (including males and females) with the maximum no. of encounters?
+
+Q2: which state/ city has the max no. of encounters, represent it using a map? are these encounters based on their race?
+
+Q3: identify, how the encounters are changed over the time, considering, both males and females.
+
+Q4: identify, weather or not, sign of mental illness, is depended on age (for different ages), for both males and females?
+
+Q5: identify, the top 5 cities, with the max. encounters, with races.
+
+Q6: create the dashboard.
+
+ 
